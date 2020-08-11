@@ -1,0 +1,2 @@
+# Numerical Model for Elastic Fibre Networks
+Welcome to the Wiki for the Elastic Fibre Network (EFN) model. This computational model was developed using PETSc and aims to provide mechanical property predictions for a range of EFN architectures.
